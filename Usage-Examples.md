@@ -19,3 +19,8 @@ pteroctl file rm file/to/delete -s ad332323
 ```
 Note that `pteroctl file` commands consider `/home/container/` as root path, so paths to needed resources need to be specified relatively to it.
 Meaning that actual path to file from example would be `/home/container/file/to/delete`.
+
+## Upload file
+```commandline
+```
+pteroctl file -s ad332323 local/path/to/file remote/path/
