@@ -22,5 +22,6 @@ Meaning that actual path to file from example would be `/home/container/file/to/
 
 ## Upload file
 ```commandline
-```
 pteroctl file -s ad332323 local/path/to/file remote/path/
+```
+
