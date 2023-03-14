@@ -25,8 +25,5 @@ deploy-client:
     cp "${PTEROCTL_CONFIG}" pteroctl.json
   script: |
     pteroctl upload -s 45f3349b build/libs/plugin.jar plugins/
-  tags:
-    - docker
-    - linux
 
 ```
