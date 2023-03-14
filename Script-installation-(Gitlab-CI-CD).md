@@ -11,6 +11,7 @@ chmod +x pteroctl
 You can replace `PTEROCTL_VERSION` with appropriate tag to get specific version of pteroctl.
 
 ## Gitlab CI/CD job example (alpine)
+This job expects pteroctl.json to be availbe as File variable in CI/CD
 
 ```yaml
 deploy-client:
